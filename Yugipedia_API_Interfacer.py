@@ -138,12 +138,9 @@ with open('YGO_Cards.csv', 'a') as file:
 			pend_eff = get_data('pendulum_effect',text)
 			effect = get_data('text',text)
 
-			# try:
 			if classification == 'Monster' and 'Effect' not in supertypes:
 				supertypes.add('Normal')
 				effect = None
-			# except TypeError:
-			# 	pass
 
 			try:
 				link_arrows = get_data('link_arrows',text).split(', ')
